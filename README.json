@@ -15,7 +15,7 @@
             "id": 101585932,
             "language": "Haskell",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-29T23:36:52Z",
+            "last_commit": "2026-12-01T20:48:26Z",
             "open_issues": 105,
             "owner": "crytic",
             "repo": "echidna",
@@ -384,7 +384,7 @@
                 "id": 101585932,
                 "language": "Haskell",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-29T23:36:52Z",
+                "last_commit": "2026-12-01T20:48:26Z",
                 "open_issues": 105,
                 "owner": "crytic",
                 "repo": "echidna",
@@ -473,7 +473,7 @@
                 "open_issues": 2,
                 "owner": "ProjectOpenSea",
                 "repo": "seaport",
-                "stars": 2265,
+                "stars": 2266,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:19:01.248Z"
@@ -494,7 +494,7 @@
                 "open_issues": 11,
                 "owner": "dmfxyz",
                 "repo": "murky",
-                "stars": 515,
+                "stars": 516,
                 "topics": [
                   "ethereum",
                   "merkle",
@@ -553,11 +553,11 @@
             "id": 64700934,
             "language": "Solidity",
             "license": "MIT",
-            "last_commit": "2026-11-30T16:49:40Z",
+            "last_commit": "2026-12-01T03:40:16Z",
             "open_issues": 348,
             "owner": "OpenZeppelin",
             "repo": "openzeppelin-contracts",
-            "stars": 27371,
+            "stars": 27373,
             "topics": [
               "ethereum",
               "evm",
@@ -636,7 +636,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T23:53:53.204Z",
+    "last_updated": "2026-12-02T08:26:29.026Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated collection of tools, frameworks, and methodologies for testing and verifying Solidity smart contracts.",
