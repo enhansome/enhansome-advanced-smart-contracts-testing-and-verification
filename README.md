@@ -19,18 +19,18 @@
 
 Arsenal of fuzzing and verification tools, tailor-made for probing and dissecting the inner workings of smart contracts.
 
-* [**Echinda | Ethereum smart contract Property-based fuzzer**](https://github.com/crytic/echidna/) ⭐ 3,204 | 🐛 105 | 🌐 Haskell | 📅 2026-12-01
-* [**ItyFuzz | EVM and MoveVM hybrid fuzzer that combines symbolic execution and fuzzing**](https://github.com/fuzzland/ityfuzz) ⭐ 1,121 | 🐛 64 | 🌐 Rust | 📅 2025-12-10
-* [**Halmos | Symbolic testing tool for EVM smart contracts**](https://github.com/a16z/halmos) ⭐ 1,048 | 🐛 96 | 🌐 Python | 📅 2025-08-06
-* [**Pyrometer | symbolic execution, abstract interpretation, and static analysis**](https://github.com/nascentxyz/pyrometer/tree/master) ⭐ 798 | 🐛 15 | 🌐 Rust | 📅 2025-02-14
-* [**Maat | Dynamic Symbolic Execution and Binary Analysis framework**](https://github.com/trailofbits/maat) ⭐ 652 | 🐛 29 | 🌐 C++ | 📅 2026-11-23
-* [**Medusa | Property-based fuzzer based on Echidna written in go**](https://github.com/crytic/medusa) ⭐ 501 | 🐛 85 | 🌐 Go | 📅 2026-10-28
-* [**Bulloak | Solidity test generator based on the Branching Tree Technique**](https://github.com/alexfertel/bulloak) ⭐ 353 | 🐛 14 | 🌐 Rust | 📅 2026-03-14
+* [**Echinda | Ethereum smart contract Property-based fuzzer**](https://github.com/crytic/echidna/) ⭐ 3,214 | 🐛 112 | 🌐 Haskell | 📅 2026-12-29
+* [**ItyFuzz | EVM and MoveVM hybrid fuzzer that combines symbolic execution and fuzzing**](https://github.com/fuzzland/ityfuzz) ⭐ 1,121 | 🐛 57 | 🌐 Rust | 📅 2025-12-10
+* [**Halmos | Symbolic testing tool for EVM smart contracts**](https://github.com/a16z/halmos) ⭐ 1,059 | 🐛 96 | 🌐 Python | 📅 2025-08-06
+* [**Pyrometer | symbolic execution, abstract interpretation, and static analysis**](https://github.com/nascentxyz/pyrometer/tree/master) ⭐ 797 | 🐛 14 | 🌐 Rust | 📅 2025-02-14
+* [**Maat | Dynamic Symbolic Execution and Binary Analysis framework**](https://github.com/trailofbits/maat) ⭐ 654 | 🐛 29 | 🌐 C++ | 📅 2026-12-27
+* [**Medusa | Property-based fuzzer based on Echidna written in go**](https://github.com/crytic/medusa) ⭐ 507 | 🐛 199 | 🌐 Go | 📅 2026-12-28
+* [**Bulloak | Solidity test generator based on the Branching Tree Technique**](https://github.com/alexfertel/bulloak) ⭐ 350 | 🐛 14 | 🌐 Rust | 📅 2026-03-14
 * [**Etheno | JSON RPC multiplexer, analysis tool wrapper, test integration tool**](https://github.com/crytic/etheno) ⚠️ Archived
-* [**Gambit | Solidity mutation system**](https://github.com/Certora/gambit) ⭐ 216 | 🐛 11 | 🌐 Rust | 📅 2026-10-29
+* [**Gambit | Solidity mutation system**](https://github.com/Certora/gambit) ⭐ 217 | 🐛 11 | 🌐 Rust | 📅 2026-10-29
 * [**Vertigo-rs | Ethereum smart contract mutation testing framework**](https://github.com/JoranHonig/vertigo) ⭐ 208 | 🐛 17 | 🌐 Python | 📅 2023-11-21
-* [**Dafny-EVM | functional specification of the Ethereum Virtual Machine in Dafny**](https://github.com/ConsenSys/evm-dafny) ⭐ 142 | 🐛 46 | 🌐 Dafny | 📅 2026-05-11
-* [**Fuzz-utils | Tool for generating Foundry unit tests from smart contract fuzzer failed properties**](https://github.com/crytic/fuzz-utils) ⭐ 116 | 🐛 19 | 🌐 Solidity | 📅 2025-08-25
+* [**Dafny-EVM | functional specification of the Ethereum Virtual Machine in Dafny**](https://github.com/ConsenSys/evm-dafny) ⭐ 141 | 🐛 46 | 🌐 Dafny | 📅 2026-05-11
+* [**Fuzz-utils | Tool for generating Foundry unit tests from smart contract fuzzer failed properties**](https://github.com/crytic/fuzz-utils) ⭐ 114 | 🐛 19 | 🌐 Solidity | 📅 2025-08-25
 * [**Optik | Echidna + Maat coupling for coverage analysis driven Fuzzing**](https://github.com/crytic/optik/tree/master) ⚠️ Archived
 * [**Foundry | Ethereum development framework written in Rust**](https://github.com/foundry-rs)
 * [**Certora Prover | Formal verification Tool**](https://docs.certora.com/en/latest/docs/whitepaper/index.html#certora-tool-suite)
@@ -41,7 +41,7 @@ Arsenal of fuzzing and verification tools, tailor-made for probing and dissectin
 
 **Fuzzing** or **fuzz** testing is an automated software testing technique that involves providing invalid, unexpected, or randomly generated data as inputs to a computer program.
 
-* [**@vn\_martinez\_ Mastering Fuzzing**](https://www.youtube.com/watch?v=83q14K-WNKM) ([seminar materials](https://github.com/Elpacos/mastering-fuzzing) ⭐ 106 | 🐛 0 | 🌐 Solidity | 📅 2023-06-29)
+* [**@vn\_martinez\_ Mastering Fuzzing**](https://www.youtube.com/watch?v=83q14K-WNKM) ([seminar materials](https://github.com/Elpacos/mastering-fuzzing) ⭐ 105 | 🐛 0 | 🌐 Solidity | 📅 2023-06-29)
 * [**@paco0x Kyber Network exploit reproduction with Fuzzing**](https://github.com/paco0x/kyber-exploit-example) ⭐ 76 | 🐛 0 | 🌐 Solidity | 📅 2023-11-27
 * [**Fuzzing Labs @Pat\_Ventuzelo ETHCC5 Fuzzing talk**](https://docs.google.com/presentation/d/1uCgiclLuoFDtIlYSenf4CbTItAtqz6_QH6XoZi8xI7Q/edit#slide=id.g1107f83abee_0_65)
 * [**Trail of Bits Fuzzing Workshop**](https://www.youtube.com/playlist?list=PLciHOL_J7Iwqdja9UH4ZzE8dP1IxtsBXI) (10 hours Workshop)
@@ -52,9 +52,9 @@ Arsenal of fuzzing and verification tools, tailor-made for probing and dissectin
 
 **Property-based** testing aims to identify and test **invariants**. Invariants are conditions expressions that should always hold true over the course of a fuzzing campaign. Invariants are about properties of the system as a whole, rather than specific reactions to specific inputs.
 
-* [**Public Use of Echidna**](https://github.com/crytic/echidna?tab=readme-ov-file#public-use-of-echidna) ⭐ 3,204 | 🐛 105 | 🌐 Haskell | 📅 2026-12-01
+* [**Public Use of Echidna**](https://github.com/crytic/echidna?tab=readme-ov-file#public-use-of-echidna) ⭐ 3,214 | 🐛 112 | 🌐 Haskell | 📅 2026-12-29
 * [**Trail of Bits pre-defined invariants**](https://github.com/crytic/properties) ⭐ 373 | 🐛 35 | 🌐 Solidity | 📅 2026-03-09
-* [**Perimetersec Public Fuzzing Campaigns List**](https://github.com/perimetersec/public-fuzzing-campaigns-list) ⭐ 130 | 🐛 0 | 📅 2026-01-24
+* [**Perimetersec Public Fuzzing Campaigns List**](https://github.com/perimetersec/public-fuzzing-campaigns-list) ⭐ 129 | 🐛 0 | 📅 2026-01-24
 * [**Trail of Bits Echidna Tutorials**](https://secure-contracts.com/program-analysis/echidna/index.html)
 * [**Gustavo Grieco - Spearbit: Echidna Workshop**](https://www.youtube.com/watch?v=kAfknRlvAt0)
 * [**@agfviggiano Advanced Fuzzing Techniques: An eBTC Case Study**](https://youtu.be/ELY_zjIAKuE?feature=shared)
@@ -70,9 +70,9 @@ Arsenal of fuzzing and verification tools, tailor-made for probing and dissectin
 
 **Differential testing** is used to ensure identical behavior between two or more implementations of equivalent code. Useful if you are upgrading/updating code, or have written a more optimized version but you want to verify congruence among implementations.
 
-* [**Seaport | Discussion #809 Understanding the "DifferentialTest" test contract**](https://github.com/ProjectOpenSea/seaport/discussions/809) ⭐ 2,266 | 🐛 2 | 🌐 Solidity | 📅 2026-11-23
-* [**Murky Merkle Tree DifferentialTests.t.sol**](https://github.com/dmfxyz/murky/blob/main/differential_testing/test/DifferentialTests.t.sol) ⭐ 516 | 🐛 11 | 🌐 Solidity | 📅 2025-02-27
-* [**EnbangWu Differential Fuzzing of solidity Fixed-point libraries**](https://github.com/EnbangWu/differential-fuzzing) ⭐ 9 | 🐛 0 | 🌐 Solidity | 📅 2023-06-28
+* [**Seaport | Discussion #809 Understanding the "DifferentialTest" test contract**](https://github.com/ProjectOpenSea/seaport/discussions/809) ⭐ 2,272 | 🐛 17 | 🌐 Solidity | 📅 2026-11-23
+* [**Murky Merkle Tree DifferentialTests.t.sol**](https://github.com/dmfxyz/murky/blob/main/differential_testing/test/DifferentialTests.t.sol) ⭐ 517 | 🐛 11 | 🌐 Solidity | 📅 2025-02-27
+* [**EnbangWu Differential Fuzzing of solidity Fixed-point libraries**](https://github.com/EnbangWu/differential-fuzzing) ⭐ 8 | 🐛 0 | 🌐 Solidity | 📅 2023-06-28
 * [**@annascarrol Solidity Summit 2023 - Differential Testing with Foundry by Anna Carroll**](https://twitter.com/i/broadcasts/1BdGYrpOQVXJX) ([link 2](https://www.youtube.com/watch?v=wV8xuj-XsjA\&list=PLX8x7Zj6VeznJuVkZtRyKwseJdrr4mNsE\&index=13))
 * [**Differential Test | Testing with Foundry**](https://www.youtube.com/watch?v=WhZQhxOG124)
 * [**Foundry Book differential testing**](https://book.getfoundry.sh/forge/differential-ffi-testing)
@@ -81,7 +81,7 @@ Arsenal of fuzzing and verification tools, tailor-made for probing and dissectin
 
 **Formal Verification** is an approach to assessing the correctness of software by checking whether a formal model of the program matches the formal specification. Unlike testing, formal verification can verify a smart contract's execution satisfies a formal specification for all executions without needing to execute it with sample data.
 
-* [**Certora Formal Verification of Openzeppelin contracts**](https://github.com/OpenZeppelin/openzeppelin-contracts/blob/master/certora/README.md) ⭐ 27,373 | 🐛 348 | 🌐 Solidity | 📅 2026-12-01
+* [**Certora Formal Verification of Openzeppelin contracts**](https://github.com/OpenZeppelin/openzeppelin-contracts/blob/master/certora/README.md) ⭐ 27,400 | 🐛 383 | 🌐 Solidity | 📅 2026-12-29
 * [**WilfredTA formal-methods-curriculum**](https://github.com/WilfredTA/formal-methods-curriculum/tree/master) ⭐ 169 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2022-07-14
 * [**Using Halmos to Formally Verify Solady's FixedPointMathLib**](https://github.com/zobront/halmos-solady) ⭐ 58 | 🐛 0 | 🌐 Solidity | 📅 2024-08-22
 * [**Certora ERC4626 TrustX 2023 workshop**](https://github.com/Certora/ERC4626_Workshop) ⭐ 3 | 🐛 0 | 🌐 Solidity | 📅 2023-12-11
@@ -105,7 +105,7 @@ Specification framework for writing structured Solidity tests.
 
 * [**@PaulRBerg Branching Tree Technique**](https://twitter.com/PaulRBerg/status/1682346315806539776)
 * [**@PaulRberg Solidity Summit 2023 Branching Tree Technique**](https://www.youtube.com/watch?v=0-EmbNVgFA4\&list=PLX8x7Zj6VeznJuVkZtRyKwseJdrr4mNsE\&index=14)
-* [**PaulRBerg/btt-examples**](https://github.com/PaulRBerg/btt-examples) ⭐ 76 | 🐛 0 | 🌐 Solidity | 📅 2026-10-09
+* [**PaulRBerg/btt-examples**](https://github.com/PaulRBerg/btt-examples) ⭐ 77 | 🐛 0 | 🌐 Solidity | 📅 2026-10-09
 
 ## Contribute
 
@@ -113,4 +113,4 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-30._

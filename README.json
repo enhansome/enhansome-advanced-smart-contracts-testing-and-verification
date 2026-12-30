@@ -15,11 +15,11 @@
             "id": 101585932,
             "language": "Haskell",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-01T20:48:26Z",
-            "open_issues": 105,
+            "last_commit": "2026-12-29T20:17:36Z",
+            "open_issues": 112,
             "owner": "crytic",
             "repo": "echidna",
-            "stars": 3204,
+            "stars": 3214,
             "topics": [
               "ethereum",
               "evm",
@@ -45,7 +45,7 @@
             "language": "Rust",
             "license": "MIT",
             "last_commit": "2025-12-10T00:09:48Z",
-            "open_issues": 64,
+            "open_issues": 57,
             "owner": "fuzzland",
             "repo": "ityfuzz",
             "stars": 1121,
@@ -80,7 +80,7 @@
             "open_issues": 96,
             "owner": "a16z",
             "repo": "halmos",
-            "stars": 1048,
+            "stars": 1059,
             "topics": []
           },
           "first_seen": "2026-08-28T21:19:01.248Z"
@@ -98,10 +98,10 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2025-02-14T15:41:16Z",
-            "open_issues": 15,
+            "open_issues": 14,
             "owner": "nascentxyz",
             "repo": "pyrometer",
-            "stars": 798,
+            "stars": 797,
             "topics": []
           },
           "first_seen": "2026-08-28T21:19:01.248Z"
@@ -118,11 +118,11 @@
             "id": 418854583,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-23T16:08:22Z",
+            "last_commit": "2026-12-27T18:34:39Z",
             "open_issues": 29,
             "owner": "trailofbits",
             "repo": "maat",
-            "stars": 652,
+            "stars": 654,
             "topics": []
           },
           "first_seen": "2026-08-28T21:19:01.248Z"
@@ -139,11 +139,11 @@
             "id": 401814297,
             "language": "Go",
             "license": "AGPL-3.0",
-            "last_commit": "2026-10-28T23:54:46Z",
-            "open_issues": 85,
+            "last_commit": "2026-12-28T14:24:48Z",
+            "open_issues": 199,
             "owner": "crytic",
             "repo": "medusa",
-            "stars": 501,
+            "stars": 507,
             "topics": []
           },
           "first_seen": "2026-08-28T21:19:01.248Z"
@@ -164,7 +164,7 @@
             "open_issues": 14,
             "owner": "alexfertel",
             "repo": "bulloak",
-            "stars": 353,
+            "stars": 350,
             "topics": [
               "cli",
               "solidity",
@@ -190,7 +190,7 @@
             "open_issues": 37,
             "owner": "crytic",
             "repo": "etheno",
-            "stars": 336,
+            "stars": 335,
             "topics": [
               "differential-testing",
               "ethereum",
@@ -218,7 +218,7 @@
             "open_issues": 11,
             "owner": "Certora",
             "repo": "gambit",
-            "stars": 216,
+            "stars": 217,
             "topics": []
           },
           "first_seen": "2026-08-28T21:19:01.248Z"
@@ -267,7 +267,7 @@
             "open_issues": 46,
             "owner": "Consensys-Incorporated",
             "repo": "evm-dafny",
-            "stars": 142,
+            "stars": 141,
             "topics": []
           },
           "first_seen": "2026-08-28T21:19:01.248Z"
@@ -288,7 +288,7 @@
             "open_issues": 19,
             "owner": "crytic",
             "repo": "fuzz-utils",
-            "stars": 116,
+            "stars": 114,
             "topics": []
           },
           "first_seen": "2026-08-28T21:19:01.248Z"
@@ -344,7 +344,7 @@
             "open_issues": 0,
             "owner": "vnmrtz",
             "repo": "mastering-fuzzing",
-            "stars": 106,
+            "stars": 105,
             "topics": []
           },
           "first_seen": "2026-08-28T21:19:01.248Z"
@@ -384,11 +384,11 @@
                 "id": 101585932,
                 "language": "Haskell",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-12-01T20:48:26Z",
-                "open_issues": 105,
+                "last_commit": "2026-12-29T20:17:36Z",
+                "open_issues": 112,
                 "owner": "crytic",
                 "repo": "echidna",
-                "stars": 3204,
+                "stars": 3214,
                 "topics": [
                   "ethereum",
                   "evm",
@@ -438,7 +438,7 @@
                 "open_issues": 0,
                 "owner": "perimetersec",
                 "repo": "public-fuzzing-campaigns-list",
-                "stars": 130,
+                "stars": 129,
                 "topics": [
                   "echidna",
                   "evm",
@@ -470,10 +470,10 @@
                 "language": "Solidity",
                 "license": "MIT",
                 "last_commit": "2026-11-23T22:51:52Z",
-                "open_issues": 2,
+                "open_issues": 17,
                 "owner": "ProjectOpenSea",
                 "repo": "seaport",
-                "stars": 2266,
+                "stars": 2272,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:19:01.248Z"
@@ -494,7 +494,7 @@
                 "open_issues": 11,
                 "owner": "dmfxyz",
                 "repo": "murky",
-                "stars": 516,
+                "stars": 517,
                 "topics": [
                   "ethereum",
                   "merkle",
@@ -521,7 +521,7 @@
                 "open_issues": 0,
                 "owner": "NewmanXBT",
                 "repo": "differential-fuzzing",
-                "stars": 9,
+                "stars": 8,
                 "topics": [
                   "evm",
                   "foundry",
@@ -553,11 +553,11 @@
             "id": 64700934,
             "language": "Solidity",
             "license": "MIT",
-            "last_commit": "2026-12-01T03:40:16Z",
-            "open_issues": 348,
+            "last_commit": "2026-12-29T16:43:24Z",
+            "open_issues": 383,
             "owner": "OpenZeppelin",
             "repo": "openzeppelin-contracts",
-            "stars": 27373,
+            "stars": 27400,
             "topics": [
               "ethereum",
               "evm",
@@ -636,7 +636,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T08:26:29.026Z",
+    "last_updated": "2026-12-30T04:02:52.650Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated collection of tools, frameworks, and methodologies for testing and verifying Solidity smart contracts.",
@@ -648,7 +648,7 @@
       "open_issues": 15,
       "owner": "GianfrancoBazzani",
       "repo": "awesome-advanced-smart-contracts-testing-and-verification",
-      "stars": 79,
+      "stars": 77,
       "topics": [
         "awesome",
         "awesome-list",
