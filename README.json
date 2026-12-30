@@ -48,7 +48,7 @@
             "open_issues": 57,
             "owner": "fuzzland",
             "repo": "ityfuzz",
-            "stars": 1121,
+            "stars": 1122,
             "topics": [
               "aptos",
               "blockchain",
@@ -554,7 +554,7 @@
             "language": "Solidity",
             "license": "MIT",
             "last_commit": "2026-12-29T16:43:24Z",
-            "open_issues": 383,
+            "open_issues": 384,
             "owner": "OpenZeppelin",
             "repo": "openzeppelin-contracts",
             "stars": 27400,
@@ -636,7 +636,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-30T04:02:52.650Z",
+    "last_updated": "2026-12-30T18:12:24.618Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated collection of tools, frameworks, and methodologies for testing and verifying Solidity smart contracts.",
